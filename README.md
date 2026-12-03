@@ -13,6 +13,9 @@ A learning and project portfolio documenting topics covered and practical work c
 | 8 | 10 November 2026 | EC2 Launch Concepts, Instance Types, Pricing and Security Groups | [View Day 8](08_EC2_Launch_Concepts/README.md) | [Class PDF](08_EC2_Launch_Concepts/EC2_Day_8.pdf) |
 | 9 | 11 November 2026 | IAM, MFA, Shared Responsibility Model and EC2 Basics | [View Day 9](09_AWS_Security_EC2_Basics/README.md) | [Study PDF](09_AWS_Security_EC2_Basics/Day_09_IAM_MFA_Shared_Responsibility_EC2_Basics.pdf) |
 | 10 | 12 November 2026 | EC2 Hands-On Lab: Apache, EBS Volumes and Snapshots | [View Day 10](10_EC2_Hands_On_Lab/README.md) | [Study PDF](10_EC2_Hands_On_Lab/Day_10_EC2_Apache_EBS_Learning_Notes.pdf) |
+| 11 | 13 November 2026 | Introduction to DevOps | [View Day 11](11_Introduction_to_DevOps/README.md) | [Learning Notes PDF](11_Introduction_to_DevOps/Day_11_Introduction_to_DevOps_Learning_Notes.pdf) |
+| 14 | 16 November 2026 | DevOps Lifecycle, CI/CD and Docker | [View Day 14](14_DevOps_CI_CD_Containerization_Docker/README.md) | [Learning Notes PDF](14_DevOps_CI_CD_Containerization_Docker/Day_14_DevOps_CI_CD_Containerization_Docker_Learning_Notes.pdf) |
+| 15 | 17 November 2026 | Docker Components, Images and Containers | [View Day 15](15_Docker_Components_Images_Containers/README.md) | [Learning Notes PDF](15_Docker_Components_Images_Containers/Day_15_Docker_Components_Images_Containers_Notes.pdf) |
 
 ## Projects
 
@@ -43,6 +46,9 @@ AWS-DevOps-Internship/
 ├── 08_EC2_Launch_Concepts/
 ├── 09_AWS_Security_EC2_Basics/
 ├── 10_EC2_Hands_On_Lab/
+├── 11_Introduction_to_DevOps/
+├── 14_DevOps_CI_CD_Containerization_Docker/
+├── 15_Docker_Components_Images_Containers/
 ├── Mini_Project_1/
 │   ├── EWB_VPC_Peering.pdf
 │   ├── README.md
@@ -65,6 +71,12 @@ Day 8 covers the EC2 launch workflow, AMIs, instance types and families, pricing
 Day 9 covers IAM components, least privilege, MFA, the AWS Shared Responsibility Model, encryption and KMS, managed services, AWS service categories, and EC2 fundamentals.
 
 Day 10 covers an EC2 hands-on lab, Apache deployment through User Data, HTTP access, EBS volumes, instance store, snapshots, and resource cleanup.
+
+Day 11 introduces DevOps culture, collaboration, automation and the eight-phase lifecycle, with detailed coverage of Plan, Code, Build and Test, alongside networking and EBS revision.
+
+Day 14 revisits the DevOps lifecycle, Git and GitHub, CI/CD, configuration management, containers, Docker concepts, AWS container services and monitoring tools.
+
+Day 15 covers Docker architecture, images, containers, Dockerfile, registries, Docker Desktop and basic Docker CLI commands.
 
 Mini Project 1 documents the design, implementation, verification, and cleanup of a VPC peering environment connecting two non-overlapping VPCs.
 

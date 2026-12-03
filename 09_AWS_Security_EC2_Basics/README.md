@@ -1,14 +1,12 @@
 # Day 9 – IAM, MFA, Shared Responsibility Model and EC2 Basics
 
-**Internship:** AWS & DevOps Internship  
-**Internship Day:** 9  
-**Class date:** 11 November 2026
+**Internship:** AWS & DevOps Internship · **Day:** 9 · **Class date:** 11 November 2026
 
 ## Overview
 
 This session revisited AWS Identity and Access Management (IAM) and introduced multi-factor authentication (MFA), the AWS Shared Responsibility Model, encryption with AWS Key Management Service (KMS), managed services, AWS service categories and Amazon EC2 fundamentals.
 
-## Topics Learned
+## Topics covered
 
 ### IAM and least privilege
 - IAM users, groups, policies and roles.
@@ -41,7 +39,7 @@ This session revisited AWS Identity and Access Management (IAM) and introduced m
 ### Amazon EC2 and IaaS
 EC2 stands for **Elastic Compute Cloud**. It is an AWS compute service and an example of Infrastructure as a Service (IaaS). An EC2 instance is a virtual server that provides computing resources such as CPU, memory, storage and networking to run applications.
 
-## Key Learning
+## Learning outcomes
 
 AWS secures the underlying cloud infrastructure, while customers secure the identities, data, operating systems, network configurations and workloads they place in AWS. Least privilege, MFA and encryption are important parts of a secure cloud environment.
 

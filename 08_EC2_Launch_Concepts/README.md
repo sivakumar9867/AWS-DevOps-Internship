@@ -1,8 +1,7 @@
 # Day 8 – EC2 Launch Concepts, Instance Types, Pricing and Security Groups
 
-**Internship:** AWS & DevOps Internship  
-**Internship Day:** 8  
-**Class date:** 10 November 2026  
+**Internship:** AWS & DevOps Internship · **Day:** 8 · **Class date:** 10 November 2026
+
 **Source:** Day 02 – EC2 Instances: Launch Steps, Types, Pricing, Key Pairs and Security Groups (15-page step-by-step class guide)
 
 ## Overview
@@ -149,7 +148,7 @@ echo '<html><h1>Hello From Your Web Server!</h1></html>' > /var/www/html/index.h
 - Losing the private key file.
 - Confusing the pricing categories discussed in class.
 
-## Key learning outcomes
+## Learning outcomes
 
 - Explain what an EC2 instance provides and why it is an IaaS service.
 - Recall the eight-step EC2 launch workflow.

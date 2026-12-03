@@ -1,8 +1,6 @@
 # Class 3 – AWS Global Infrastructure
 
-**Internship day:** 3  
-**Class date:** 5 November 2026  
-**Internship:** AWS & DevOps Internship
+**Internship:** AWS & DevOps Internship · **Day:** 3 · **Class date:** 5 November 2026
 
 ## Overview
 
@@ -51,7 +49,7 @@ The class notes covered the basic requirements for creating an AWS account:
 
 The notes also emphasize staying within Free Tier limits and terminating resources that are no longer needed.
 
-## Remember for Interviews and Exams
+## Key points to remember
 
 - A Region contains Availability Zones.
 - An Availability Zone contains one or more data centres.

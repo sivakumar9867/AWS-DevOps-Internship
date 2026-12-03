@@ -1,8 +1,6 @@
 # Day 10 – EC2 Hands-On Lab: Apache Web Server, EBS Volumes and Snapshots
 
-**Internship:** AWS & DevOps Internship  
-**Internship Day:** 10  
-**Class date:** 12 November 2026
+**Internship:** AWS & DevOps Internship · **Day:** 10 · **Class date:** 12 November 2026
 
 ## Overview
 
@@ -21,10 +19,10 @@ This session focused on launching and configuring an Amazon EC2 instance, deploy
 - EBS snapshots and backup/recovery concepts
 - Resource cleanup to avoid unnecessary charges
 
-## Key Learning
+## Learning outcomes
 
 This hands-on lab connected EC2 configuration, security group rules, launch-time automation, Apache deployment, persistent storage and snapshot-based backup into one AWS workflow.
 
-## Study Resource
+## Study resource
 
-The Day 10 PDF study resource is prepared locally and included in the upload package. The PDF itself is not yet committed to this repository.
+[Day 10 – EC2, Apache, EBS Volumes and Snapshots learning notes](Day_10_EC2_Apache_EBS_Learning_Notes.pdf)

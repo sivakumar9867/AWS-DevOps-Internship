@@ -1,7 +1,6 @@
 # Day 1 – Cloud Computing Basics and AWS Pricing
 
-**Class date:** 3 November 2026  
-**Internship:** AWS & DevOps Internship
+**Internship:** AWS & DevOps Internship · **Day:** 1 · **Class date:** 3 November 2026
 
 ## Overview
 

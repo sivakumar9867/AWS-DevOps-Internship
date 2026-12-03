@@ -1,9 +1,6 @@
 # Day 7 – IAM: Identity and Access Management
 
-**Internship:** AWS & DevOps Internship  
-**Internship Day:** 7  
-**Class Number:** 4  
-**Class date:** 9 November 2026
+**Internship:** AWS & DevOps Internship · **Day:** 7 · **Class date:** 9 November 2026 · **Class number:** 4
 
 ## Overview
 
@@ -11,7 +8,7 @@ This session covered AWS Identity and Access Management (IAM).
 
 The session introduced how IAM controls who can access AWS resources and what actions they are permitted to perform.
 
-## Topics Learned
+## Topics covered
 
 ### The three A's
 - **Authentication:** proving who you are.
@@ -40,11 +37,11 @@ A policy defines permissions. A role is an identity that can be assumed to obtai
 
 Grant only the permissions required to perform a specific task. The class discussion illustrated this with EC2 access being allowed while an ungranted S3 action was denied.
 
-## Study Resource
+## Study resource
 
 - [IAM – Day 7, Class 4 PDF](IAM_Day_7_Class_4.pdf)
 
-## LinkedIn Update
+## LinkedIn update
 
 - [View the Day 7 LinkedIn post](https://lnkd.in/p/g_PGHxsm)
 

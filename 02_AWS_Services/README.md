@@ -1,7 +1,7 @@
 # Day 2 – EC2 Web Server Deployment and File Transfer
 
-**Class date:** 4 November 2026  
-**Internship:** AWS & DevOps Internship  
+**Internship:** AWS & DevOps Internship · **Day:** 2 · **Class date:** 4 November 2026
+
 **Practical environment:** AWS Console, Amazon EC2, Amazon Linux 2023, Apache HTTP Server, SSH, WinSCP (SFTP)
 
 ## Overview
@@ -57,7 +57,7 @@ Created a custom HTML page at `/var/www/html/index.html`. The page identified th
 
 The webpage was successfully opened in a laptop browser using the instance's public IPv4 address over HTTP.
 
-## Practical Evidence
+## Practical evidence
 
 All ten screenshots are uploaded to the [evidence folder](evidence/).
 
@@ -81,7 +81,7 @@ After evidence collection:
 - The Elastic IP was released.
 - The separate Windows EC2 instance was left untouched.
 
-## Key Learning Outcomes
+## Learning outcomes
 
 - Connecting to a Linux EC2 instance using SSH.
 - Transferring files securely with WinSCP over SFTP.

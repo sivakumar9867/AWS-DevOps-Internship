@@ -1,14 +1,12 @@
 # Day 11 – Introduction to DevOps
 
-**Internship:** AWS & DevOps Internship  
-**Internship Day:** 11  
-**Class date:** 13 November 2026
+**Internship:** AWS & DevOps Internship · **Day:** 11 · **Class date:** 13 November 2026
 
 ## Overview
 
 This session introduced DevOps as a culture that brings development and operations teams together. It covered collaboration, automation, the eight phases of the DevOps lifecycle, version control and core tools. The session also revisited public and private IPv4 addresses and Amazon EBS concepts.
 
-## Topics Covered
+## Topics covered
 
 - Public and private IPv4 addresses
 - Amazon EBS volumes, Availability Zones and snapshots
@@ -20,13 +18,11 @@ This session introduced DevOps as a culture that brings development and operatio
 - Planning, build automation and testing tools
 - Difference between a Git commit, push and deployment
 
-## Key Learning
+## Learning outcomes
 
 DevOps is a culture and working approach rather than a single tool or service. Collaboration, version control, automation and testing help teams deliver and operate software more reliably.
 
-## Study Resource
+## Study resource
 
-Add the supplied Day 11 learning-notes PDF to this folder using the filename:
-
-`Day_11_Introduction_to_DevOps_Learning_Notes.pdf`
+[Day 11 – Introduction to DevOps learning notes](Day_11_Introduction_to_DevOps_Learning_Notes.pdf)
 
